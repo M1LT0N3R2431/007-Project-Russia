@@ -107,3 +107,7 @@ No game assets are included or distributed. You must own the game to use this pr
 ## License
 
 The source code is released under the MIT license, see [LICENSE](LICENSE).
+
+## Complaints or suggestions 
+If you encounter any issues with the game or would like to suggest improvements, you can use the following Discord channel:
+https://discord.com/channels/1575856816141639840/1575856817207124050
