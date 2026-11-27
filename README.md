@@ -107,3 +107,7 @@ No se incluyen ni se distribuyen archivos del juego. Necesitas poseer el juego p
 ## Licencia
 
 El código fuente se publica bajo la licencia MIT, ver [LICENSE](LICENSE).
+
+## Quejas o sugerencias 
+Si tienen problemas con el juego o sugerir mejoras, les dejo el siguiente canal de discord:
+https://discord.com/channels/1575856816141639840/1575856817207124049
