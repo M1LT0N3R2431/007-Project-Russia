@@ -19,10 +19,6 @@ The APK is on the [Releases](https://github.com/M1LT0N3R2431/007-Project-Russia/
 
 Here is a performance test of the Android port: https://youtu.be/T5RSvJPlW7E?si=6n0a_dw3wJJLXrXw
 
-## Complaints or suggestions 
-If you encounter any issues with the game or would like to suggest improvements, you can use the following Discord channel:
-https://discord.com/channels/1575856816141639840/1575856817207124050
-
 ## Requirements
 
 - **Phone:** arm64 device with Vulkan 1.1, Android 8.0 (API 26) or newer.
