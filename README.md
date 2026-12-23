@@ -19,10 +19,6 @@ El APK está en la página de [Releases](https://github.com/M1LT0N3R2431/007-Pro
 
 Aquí les dejo un test de rendimiento del port para Android: https://youtu.be/T5RSvJPlW7E?si=6n0a_dw3wJJLXrXw
 
-## Quejas o sugerencias 
-Si tienen problemas con el juego o sugerir mejoras, les dejo el siguiente canal de discord:
-https://discord.com/channels/1575856816141639840/1575856817207124049
-
 ## Requisitos
 
 - **Teléfono:** dispositivo arm64 con Vulkan 1.1, Android 8.0 (API 26) o superior.
